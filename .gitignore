@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Kotlin compiler cache
+.kotlin/
+
+# Local machine configuration (SDK path etc.)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android Studio captures / native build
+captures/
+.cxx/
+*.apk
