@@ -98,4 +98,16 @@ class ConfigureViewModel(
     fun persistAsLastUsed(config: WorkoutConfig) {
         viewModelScope.launch { lastUsedConfigStore.save(config) }
     }
+
+    fun loadPreset(config: WorkoutConfig) {
+        _uiState.update {
+            it.copy(
+                sets = config.sets.toString(),
+                prepSeconds = config.prepSeconds.toString(),
+                workSeconds = config.workSeconds.toString(),
+                restSeconds = config.restSeconds.toString(),
+            )
+        }
+        revalidate()
+    }
 }
